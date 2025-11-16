@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Page</title>
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+    }
+    ul {
+      list-style-type: none;
+      padding: 0;
+      display: flex;
+      gap: 15px;
+    }
+    li a {
+      text-decoration: none;
+      font-weight: bold;
+    }
+    li a:hover {
+      text-decoration: underline;
+    }
+    img {
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+    h1, p {
+      text-align: center;
+    }
+    marquee {
+      color: darkblue;
+      font-weight: bold;
+    }
+  </style>
+   <script src="sliderengine/jquery.js"></script>
+    <script src="sliderengine/amazingslider.js"></script>
+    <link rel="stylesheet" type="text/css" href="sliderengine/amazingslider-1.css">
+    <script src="sliderengine/initslider-1.js"></script>
+</head>
+<body>
+
+  <ul>
+    <li><a href="#" style="color:red;"><i class="fas fa-home"></i> Home</a></li>
+    <li><a href="../ABOUT/about.html" style="color:blue;">About</a></li>
+    <li><a href="../contact/contact.html#contact" style="color:green;">Contact</a></li>
+    <li><a href="../gallery/gallery.html" style="color:pink;">Gallery</a></li>
+  </ul>
+
+  <h1>Hello My Website</h1>
+
+  <div class="amazingslider-wrapper" id="amazingslider-wrapper-1" style="display:block;position:relative;max-width:900px;margin:0px auto 86px;">
+        <div class="amazingslider" id="amazingslider-1" style="display:block;position:relative;margin:0 auto;">
+            <ul class="amazingslider-slides" style="display:none;">
+                <li><img src="images/new6.jpg" alt="new6"  title="new6" />
+                </li>
+                <li><img src="images/new5.jpg" alt="new5"  title="new5" />
+                </li>
+                <li><img src="images/new3.jpg" alt="new3"  title="new3" />
+                </li>
+                <li><img src="images/new2.png" alt="new2"  title="new2" />
+                </li>
+            </ul>
+            <ul class="amazingslider-thumbnails" style="display:none;">
+                <li><img src="images/new6-tn.jpg" alt="new6" title="new6" /></li>
+                <li><img src="images/new5-tn.jpg" alt="new5" title="new5" /></li>
+                <li><img src="images/new3-tn.jpg" alt="new3" title="new3" /></li>
+                <li><img src="images/new2-tn.png" alt="new2" title="new2" /></li>
+            </ul>
+        <div class="amazingslider-engine"><a href="http://amazingslider.com" title="Responsive jQuery Content Slider">Responsive jQuery Content Slider</a></div>
+
+  <img
+    src="https://images.unsplash.com/photo-1546900703-cf06143d1239?auto=format&fit=crop&q=80&w=600"
+    alt="Sample Image"
+    width="300"
+    height="300"
+  />
+
+  <img
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQbJfXbFidbF9d1_yb917zo0MN4upmeDlUNg&s"
+    alt="Product Image"
+    width="300"
+    height="300"
+  />
+
+  <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque ipsa omnis qui illo ex fugit asperiores
+    deserunt laborum tempora maiores...
+  </p>
+
+  <a href="#contact">Get Chat Details</a>
+
+  <h1>Home Page</h1>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil eos necessitatibus tenetur...</p>
+
+  <h1 id="Open">
+    <marquee behavior="alternate">Memon</marquee>
+  </h1>
+
+  <p id="contact">
+    <a href="https://www.facebook.com/AliRaza.com.9" target="_blank" style="color:blue;">
+      <i class="fab fa-facebook"></i> Open Facebook
+    </a><br />
+    <a href="https://wa.me/92333352111" target="_blank" style="color:green;">
+      <i class="fab fa-whatsapp"></i> WhatsApp Call
+    </a><br />
+    <a href="tel:033900443028" target="_blank" style="color:red;">
+      <i class="fas fa-phone-alt"></i> Phone Call
+    </a>
+  </p>
+
+  <a href="#top">Go to Top</a>
+
+</body>
+</html>

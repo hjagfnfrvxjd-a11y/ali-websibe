@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery Page</title>
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 15px;
+    }
+
+    li a {
+      text-decoration: none;
+      font-weight: bold;
+      padding: 6px 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    li a:hover {
+      background-color: #f0f0f0;
+    }
+
+    .home { color: red; }
+    .about { color: blue; }
+    .contact { color: green; }
+    .gallery { color: hotpink; }
+
+    h1 {
+      color: #333;
+      margin-top: 30px;
+    }
+
+    img {
+      width: 300px;
+      height: auto;
+      margin: 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <ul>
+    <li><a href="../ali.html" class="home"><i class="fa-solid fa-house"></i> Home</a></li>
+    <li><a href="../ABOUT/about.html" class="about"><i class="fa-solid fa-user"></i> About</a></li>
+    <li><a href="../contact/contact.html" class="contact"><i class="fa-solid fa-phone"></i> Contact</a></li>
+    <li><a href="#" class="gallery"><i class="fa-solid fa-image"></i> Gallery</a></li>
+  </ul>
+
+  <h1>Gallery Page</h1>
+
+  <img 
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-cXFuavrc6SQ1s7DJvs55FQ-BF0bqYSM-iw&s" 
+    alt="Product Image 1"
+  />
+
+  <img 
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgBjqvoFONWY_dSEHEjmKC72sJcXjBbOFTZg&s" 
+    alt="Product Image 2"
+    width="300"
+    height="300"
+  />
+
+</body>
+</html>
